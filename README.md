@@ -18,3 +18,10 @@ Pixora is a modern Android photo and video gallery designed to give users a fast
 - Expo
 - TypeScript
 - Android MediaStore
+
+
+## Download Pixora
+
+[**Download Pixora v1.0.0 (APK)**](https://github.com/owaisarahmani-beep/Pixora/releases/download/v1.0.0/app-release.apk)
+
+Android 10+ required.
